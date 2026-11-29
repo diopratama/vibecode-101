@@ -46,6 +46,8 @@ Before writing any code, help me draft a concise, technical PRD:
 3. After I answer, generate a `PRD.md` covering: Goal, Core User Flow, Tech Stack, Data Model, MVP Scope, and Non-Goals.
 ```
 
+> **Tip**: You can also pair this step with interactive spec-refinement skills from [skills.sh](https://www.skills.sh/)—such as `grill-me` or `grill-with-docs` (`mattpocock/skills`) to surface hidden edge cases, and `domain-modeling` to validate your data entities before implementation.
+
 ---
 
 ## From PRD to Execution Plan (Task Breakdown)

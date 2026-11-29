@@ -18,9 +18,10 @@ AI models are optimized to make code **work quickly**, not to make it **secure b
 - AI may construct SQL queries or shell commands using *string interpolation* (`` `SELECT * FROM users WHERE id = ${id}` `` or `exec("ls " + input)`).
 - **Mitigation**: Enforce *parameterized queries* / ORM usage, avoid `dangerouslySetInnerHTML` or `eval()`, and validate every API input with strict schemas (Zod, Pydantic, Joi).
 
-### D. Slopsquatting (Package Name Hallucination)
+### D. Slopsquatting & Untrusted Agent Skills (Supply Chain)
 - If an AI hallucinates a package name that doesn't exist, attackers can register that exact name on npm/PyPI with malicious code.
-- **Mitigation**: Always manually verify every new package before running `npm install` or `pip install` (check download counts, maintainers, and official repo).
+- Similarly, third-party Agent Skills (`SKILL.md` or bundled scripts) can introduce prompt injection or unsafe commands if installed blindly.
+- **Mitigation**: Always manually verify every new package before running `npm install` or `pip install` (check download counts, maintainers, and official repo). For Agent Skills, check [`skills.sh/audits`](https://www.skills.sh/audits) (which aggregates **Gen Agent Trust Hub**, **Socket**, and **Snyk** security checks) and inspect `SKILL.md` before installing.
 
 ### E. Overly Permissive Defaults
 - Common examples: `CORS: *`, missing rate limits, cookies without `HttpOnly` / `Secure` / `SameSite`, or file uploads without type and size validation.

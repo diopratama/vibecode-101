@@ -41,7 +41,38 @@ When building or selecting *skills* for your vibecoding workflow, prioritize the
 
 ---
 
-## 3. Best Practices for Writing `AGENTS.md` / Rules
+## 3. Discovering & Installing Skills with `skills.sh`
+
+Instead of writing every skill from scratch, you can browse and install community and official skills from **[The Agent Skills Directory (`skills.sh`)](https://www.skills.sh/)** using the open-source `skills` CLI:
+
+```bash
+# Search for skills by keyword
+npx skills find <query>
+
+# Install a skill from GitHub
+npx skills add <owner/repo>
+
+# List locally installed skills
+npx skills ls
+```
+
+### Recommended `skills.sh` Skills for Vibecoding
+
+| Workflow Stage | Skill (`owner/repo`) | What It Helps With |
+| :--- | :--- | :--- |
+| **Discovery** | `find-skills` (`vercel-labs/skills`) | Lets your agent search and discover relevant skills on demand. |
+| **PRD & Design** | `grill-me` (`mattpocock/skills`) | Interviews you relentlessly to resolve ambiguous requirements and edge cases before coding. |
+| **Docs Grounding** | `grill-with-docs` (`mattpocock/skills`) | Stress-tests your plan and design decisions against real documentation. |
+| **Architecture** | `domain-modeling` / `codebase-design` (`mattpocock/skills`) | Structures domain entities and module boundaries cleanly before implementation. |
+| **Frontend & UI** | `frontend-design` (`anthropics/skills`), `ui-taste` (`uizze.sh`) | Produces polished, cohesive UI and avoids generic AI-looking layouts. |
+| **Verification** | `agent-browser` (`vercel-labs/agent-browser`) | Automates real browser checks to verify rendered UI and catch runtime errors. |
+| **Debugging** | `diagnosing-bugs` / `triage` (`mattpocock/skills`) | Guides systematic root-cause debugging instead of random trial-and-error edits. |
+
+> **Tip**: Check [`skills.sh/official`](https://www.skills.sh/official) for skills maintained directly by technology makers (such as `anthropics/skills`, `vercel-labs/agent-skills`, and `auth0/agent-skills`), and [`skills.sh/packs`](https://www.skills.sh/packs) for curated bundles. Always check [`skills.sh/audits`](https://www.skills.sh/audits) before installing third-party skills.
+
+---
+
+## 4. Best Practices for Writing `AGENTS.md` / Rules
 
 Your root rules file (`AGENTS.md` or IDE rules) should be **concise, specific, and verifiable**. Avoid long essays—they waste *context window* budget.
 
@@ -56,7 +87,7 @@ Include at least these 5 essentials:
 
 ---
 
-## 4. Context Hygiene (Keeping Context Healthy)
+## 5. Context Hygiene (Keeping Context Healthy)
 
 The longer a single conversation runs, the higher the risk of the agent losing focus (*context rot*).
 

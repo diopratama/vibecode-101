@@ -21,6 +21,7 @@ Use this checklist before merging or deploying AI-generated code.
 
 ## 4. Dependencies & Supply Chain
 - [ ] Every new package suggested by AI has been verified for existence, reputation, and official repository (anti-*slopsquatting*).
+- [ ] Third-party Agent Skills were checked on [`skills.sh/audits`](https://www.skills.sh/audits) (Gen, Socket, Snyk) and their `SKILL.md` / scripts were reviewed before installation.
 - [ ] Lockfiles (`package-lock.json`, `pnpm-lock.yaml`, `uv.lock`, etc.) are updated and committed.
 - [ ] Dependency audits (`npm audit`, `pip-audit`, etc.) and SAST/linters pass with no critical findings.
 
