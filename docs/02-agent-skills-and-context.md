@@ -66,6 +66,7 @@ npx skills ls
 | **Architecture** | `domain-modeling` / `codebase-design` (`mattpocock/skills`) | Structures domain entities and module boundaries cleanly before implementation. |
 | **Frontend & UI** | `frontend-design` (`anthropics/skills`), `ui-taste` (`uizze.sh`) | Produces polished, cohesive UI and avoids generic AI-looking layouts. |
 | **Verification** | `agent-browser` (`vercel-labs/agent-browser`) | Automates real browser checks to verify rendered UI and catch runtime errors. |
+| **Security** | `addyosmani/agent-skills@security-and-hardening`, `openai/skills@security-best-practices`, `getsentry/skills@security-review`, `openai/skills@security-threat-model` | Enforces secure-by-default coding, threat modeling, and structured security reviews (see [Session 04](04-securing-ai-generated-code.md)). |
 | **Debugging** | `diagnosing-bugs` / `triage` (`mattpocock/skills`) | Guides systematic root-cause debugging instead of random trial-and-error edits. |
 
 > **Tip**: Check [`skills.sh/official`](https://www.skills.sh/official) for skills maintained directly by technology makers (such as `anthropics/skills`, `vercel-labs/agent-skills`, and `auth0/agent-skills`), and [`skills.sh/packs`](https://www.skills.sh/packs) for curated bundles. Always check [`skills.sh/audits`](https://www.skills.sh/audits) before installing third-party skills.
