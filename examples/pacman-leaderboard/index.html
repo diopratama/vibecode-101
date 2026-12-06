@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pac-Man + Hardened Leaderboard</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      body {
+        margin: 0;
+        background: #0b0d11;
+        color: #e5e7eb;
+        display: flex;
+        justify-content: center;
+        padding: 2rem 1rem;
+      }
+      .layout {
+        display: grid;
+        grid-template-columns: auto 280px;
+        gap: 2rem;
+        align-items: start;
+      }
+      @media (max-width: 760px) {
+        .layout {
+          grid-template-columns: 1fr;
+        }
+      }
+      canvas {
+        border: 2px solid #2563eb;
+        border-radius: 8px;
+        background: #000;
+        display: block;
+      }
+      .panel {
+        background: #131720;
+        border: 1px solid #1f2937;
+        border-radius: 8px;
+        padding: 1rem;
+      }
+      .hud {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 0.75rem;
+        font-weight: 600;
+      }
+      .controls {
+        display: flex;
+        gap: 0.5rem;
+        margin-top: 0.75rem;
+      }
+      button {
+        background: #2563eb;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        padding: 0.5rem 0.9rem;
+        cursor: pointer;
+        font-weight: 600;
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0.5rem;
+        border-radius: 6px;
+        border: 1px solid #374151;
+        background: #0b0d11;
+        color: #fff;
+        margin-bottom: 0.5rem;
+      }
+      ol {
+        padding-left: 1.25rem;
+        margin: 0.5rem 0 0;
+      }
+      li {
+        margin-bottom: 0.35rem;
+      }
+      .status {
+        min-height: 1.25rem;
+        font-size: 0.875rem;
+        color: #fbbf24;
+        margin-top: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="layout">
+      <section>
+        <div class="hud">
+          <span>Score: <strong id="score">0</strong></span>
+          <span>Lives: <strong id="lives">3</strong></span>
+          <span id="game-state">PLAYING</span>
+        </div>
+        <canvas id="game-canvas" width="420" height="420"></canvas>
+        <div class="controls">
+          <button id="restart-btn" type="button">Restart</button>
+          <span style="font-size: 0.85rem; color: #9ca3af; align-self: center;">Use Arrow Keys or WASD</span>
+        </div>
+      </section>
+
+      <aside class="panel">
+        <h2 style="margin-top: 0; font-size: 1.1rem;">Leaderboard</h2>
+        <form id="score-form">
+          <input
+            id="player-name"
+            type="text"
+            minlength="2"
+            maxlength="16"
+            pattern="[A-Za-z0-9_-]{2,16}"
+            placeholder="Player name (2-16 chars)"
+            required
+          />
+          <button id="submit-score-btn" type="submit">Submit Current Score</button>
+        </form>
+        <div id="form-status" class="status"></div>
+        <ol id="leaderboard-list"></ol>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

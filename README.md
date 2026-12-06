@@ -14,6 +14,15 @@ Vibecoding is not about throwing a single prompt like *"build me app X"* and bli
 | **02** | [Agent Skills & Context Management](docs/02-agent-skills-and-context.md) | Leveraging *Agent Skills*, *Project Rules*, MCP servers, and separating planning from execution. |
 | **03** | [Reducing Hallucinations & AI Slop](docs/03-anti-hallucination-and-ai-slop.md) | Grounding techniques, small-batch prompting, test-first workflows, and spotting/removing AI slop. |
 | **04** | [Securing AI-Generated Code](docs/04-securing-ai-generated-code.md) | Mitigating common AI code vulnerabilities (secrets, slopsquatting, auth bypass, injection) and setting up security gates. |
+| **05** | [Common Mistakes vs. Best Practices](docs/05-common-mistakes-vs-best-practices.md) | Side-by-side comparison of "prompt-and-pray" habits against structured vibecoding workflows. |
+| **06** | [End-to-End Example: Pac-Man + Leaderboard API](docs/06-end-to-end-example-pacman.md) | Complete walkthrough building a playable Pac-Man game with a hardened Express API, tests, and CI. |
+
+---
+
+## 💻 Runnable Example & Repo Dogfooding
+
+- **Runnable App**: [`examples/pacman-leaderboard`](examples/pacman-leaderboard/README.md) — TypeScript + Vite + HTML5 Canvas + hardened Express API + Vitest.
+- **Dogfooding Configs**: [PRD.md](PRD.md), [AGENTS.md](AGENTS.md), [.agents/rules/security.md](.agents/rules/security.md), [sonar-project.properties](sonar-project.properties), and [CI Workflow](.github/workflows/ci.yml).
 
 ---
 
