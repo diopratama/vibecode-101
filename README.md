@@ -20,7 +20,7 @@ If this is your first time building an app with AI, do these three things before
 1. **Open an empty project folder** in your AI coding tool (such as Antigravity, Cursor, Claude Code, or Windsurf).
 2. **Copy the [`starter/`](starter/README.md) kit** into your project folder (`PRD.md`, `AGENTS.md`, and `.agents/rules/security.md`)—or paste this one-line prompt into your AI:
    > *"Set up this project using the `starter/` structure from Vibecode 101: create `PRD.md`, `AGENTS.md`, and `.agents/rules/security.md`. Then ask me 5 clarifying questions about my app idea before writing any code."*
-3. **Or generate your first prompt visually** using the interactive [Prompt & PRD Builder](tools/prompt-builder.html) (open it in any browser).
+3. **Or generate your first prompt visually** using the interactive [Prompt & PRD Builder](https://diopratama.github.io/vibecode-101/) (runs directly in your browser).
 4. **Add a few starter helper skills** from [skills.sh](https://www.skills.sh/) (see the Starter Skill Pack in Step 2 below).
 
 ---
@@ -252,7 +252,7 @@ Once you are comfortable with the workflow above, explore the detailed modules a
 | [06 — End-to-End Example: Pac-Man](docs/06-end-to-end-example-pacman.md) | Full walkthrough of building [`examples/pacman-leaderboard`](examples/pacman-leaderboard/README.md). |
 | [07 — Before vs. After: Real Secure Code](docs/07-before-vs-after-secure-code.md) | Side-by-side comparison of unsafe AI output vs. hardened code. |
 | [Starter Kit](starter/README.md) | Ready-to-copy `PRD.md`, `AGENTS.md`, and `.agents/rules/security.md` with a 1-prompt setup. |
-| [Interactive Prompt & PRD Builder](tools/prompt-builder.html) | Browser tool to assemble your first structured prompt and `PRD.md`. |
+| [Interactive Prompt & PRD Builder](https://diopratama.github.io/vibecode-101/) | Browser tool to assemble your first structured prompt and `PRD.md` (source: [`tools/prompt-builder.html`](tools/prompt-builder.html)). |
 | [Templates](templates/prd-template.md) | Copyable [PRD](templates/prd-template.md), [`AGENTS.md`](templates/agents-rules-template.md), and [Security Checklist](templates/security-review-checklist.md). |
 
 ---
