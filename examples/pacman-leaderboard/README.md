@@ -1,5 +1,7 @@
 # Pac-Man + Hardened Leaderboard API
 
+![Live screenshot of Pac-Man game and Hardened Leaderboard running in browser](../../assets/images/08-pacman-live-screenshot.png)
+
 Reference application for [Session 06: End-to-End Vibecoding Example](../../docs/06-end-to-end-example-pacman.md).
 
 ## Security Controls Demonstrated

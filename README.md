@@ -1,10 +1,28 @@
 # Vibecode 101: A Practical Guide for Everyday Builders
 
+![Beginner Friendly](https://img.shields.io/badge/Audience-Non--Developers_%26_Builders-2563eb?style=flat-square)
+![Tests](https://img.shields.io/badge/Example_Tests-9%2F9_Passing-16a34a?style=flat-square)
+![Security Audit](https://img.shields.io/badge/npm_audit-0_vulnerabilities-16a34a?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-Strict-2563eb?style=flat-square)
+
 ![Architect guiding AI builder with a PRD and Rules](assets/images/01-architect-and-builder.jpg)
 
 You do not need to be a software engineer to build useful apps with AI. Think of yourself as the **architect and project manager**, and the AI as a **very fast builder**. If you give vague instructions, the builder guesses—and guesses lead to broken features, messy layouts, and security holes.
 
 This guide walks you through vibecoding from start to finish in plain English: **first, what usually goes wrong**, and **second, the step-by-step workflow to get safe, working results**.
+
+---
+
+## Quick Start: Your First 5 Minutes
+
+If this is your first time building an app with AI, do these three things before typing your first feature request:
+
+1. **Open an empty project folder** in your AI coding tool (such as Antigravity, Cursor, Claude Code, or Windsurf).
+2. **Copy the two starter templates** into your project folder:
+   - Copy [`templates/prd-template.md`](templates/prd-template.md) to `PRD.md` (your 1-page plan).
+   - Copy [`templates/agents-rules-template.md`](templates/agents-rules-template.md) to `AGENTS.md` (your house rules).
+   - *Tip: You do not need to do this manually. Ask your AI: "Copy `templates/prd-template.md` to `PRD.md` and `templates/agents-rules-template.md` to `AGENTS.md` in my project."*
+3. **Add a few starter helper skills** from [skills.sh](https://www.skills.sh/) (see the Starter Skill Pack in Step 2 below).
 
 ---
 
@@ -85,13 +103,16 @@ Follow these four steps in order. Each step keeps the AI focused, honest, and sa
 
 ### Step 1: Start with a Simple Plan (PRD)
 
+![Anatomy of a Good Prompt vs. Vague Prompt](assets/images/06-anatomy-of-good-prompt.jpg)
+
 Before asking for any code, describe what you want in a short **Product Requirements Document (PRD)**. A good PRD answers four questions:
 1. Who is this for, and what should it do?
 2. What is the **smallest working version** (MVP) we should build first?
 3. What are we **explicitly NOT building** right now (Non-Goals)?
 4. What could go wrong (abuse, bad inputs, privacy)?
 
-**What to type instead (Good Prompt):**
+> [!TIP]
+> **What to type instead (Good Prompt):**
 > *"I want to build a browser-based Pac-Man game with a top-10 leaderboard. Before writing any code, ask me 5 clarifying questions about the gameplay, score rules, and what we should leave out of version 1. Then help me write a short `PRD.md` file."*
 
 See [Session 01: Starting with a PRD](docs/01-starting-with-prd.md) and the [PRD Template](templates/prd-template.md).
@@ -105,11 +126,24 @@ See [Session 01: Starting with a PRD](docs/01-starting-with-prd.md) and the [PRD
 Once you have a plan, give the AI permanent house rules and specialized helpers:
 
 - **House Rules (`AGENTS.md` and `.agents/rules/`)**: Short rules stored in your project folder that apply to *every* prompt—such as "never hardcode passwords or API keys," "always check inputs on the server," and "never leave fake placeholder data."
-- **Helper Skills (`SKILL.md`)**: Focused checklists the AI loads when doing a specific job (like designing UI, planning, or reviewing security). You can browse verified community and official skills on [skills.sh](https://www.skills.sh/):
-  - **Clarify your idea**: `mattpocock/skills` (`grill-me`) — asks tough questions before coding starts.
-  - **Design better screens**: `anthropics/skills` (`frontend-design`) — avoids generic, clunky layouts.
-  - **Check your app in a real browser**: `vercel-labs/agent-browser` (`agent-browser`) — clicks through the live page to catch visual or runtime errors.
-  - **Prevent security flaws**: `addyosmani/agent-skills@security-and-hardening` and `getsentry/skills@security-review`.
+- **Helper Skills (`SKILL.md`)**: Focused checklists the AI loads when doing a specific job (like designing UI, planning, or reviewing security). You can browse and install verified skills from [skills.sh](https://www.skills.sh/).
+
+#### Starter Skill Pack from `skills.sh`
+
+You do not need to memorize terminal commands—you can ask your AI to run these for you, or paste them into your terminal:
+
+| When You Need Help With... | Skill (`owner/repo`) | Install Command |
+| :--- | :--- | :--- |
+| **Clarifying an unclear idea** | `mattpocock/skills` (`grill-me`) | `npx skills add mattpocock/skills@grill-me` |
+| **Finding more skills on demand** | `vercel-labs/skills` (`find-skills`) | `npx skills add vercel-labs/skills@find-skills` |
+| **Designing clean, non-generic screens** | `anthropics/skills` (`frontend-design`) | `npx skills add anthropics/skills@frontend-design` |
+| **Polishing visual taste & layout** | `uizze.sh` (`ui-taste`) | `npx skills add uizze.sh@ui-taste` |
+| **Finding why something is broken** | `mattpocock/skills` (`diagnosing-bugs`) | `npx skills add mattpocock/skills@diagnosing-bugs` |
+| **Checking the live app in a browser** | `vercel-labs/agent-browser` (`agent-browser`) | `npx skills add vercel-labs/agent-browser` |
+| **Writing safe code by default** | `addyosmani/agent-skills` (`security-and-hardening`) | `npx skills add addyosmani/agent-skills@security-and-hardening` |
+| **Reviewing changes for security flaws** | `getsentry/skills` (`security-review`) | `npx skills add getsentry/skills@security-review` |
+
+> **Beginner Tip:** Always check a skill's safety rating on [`skills.sh/audits`](https://www.skills.sh/audits) before installing it. If you prefer not to touch the terminal, tell your AI: *"Check `skills.sh/audits` for `mattpocock/skills@grill-me` and install it for this project."*
 
 **What to type instead (Good Prompt):**
 > *"Read `PRD.md` and `AGENTS.md`. Before we start coding, use the `grill-me` approach to check if any game rules or edge cases are still unclear, then propose a 3-step build plan."*
@@ -120,9 +154,12 @@ See [Session 02: Agent Skills & Context Management](docs/02-agent-skills-and-con
 
 ### Step 3: Build One Small Piece at a Time & Verify
 
+![Small-Batch Loop vs. Giant Dump](assets/images/07-small-batch-loop.jpg)
+
 Never ask for the whole app at once. Build one small piece, run automated checks on it, and inspect what changed before moving on.
 
-**What to type instead (Good Prompt):**
+> [!TIP]
+> **What to type instead (Good Prompt):**
 > *"Let's build Step 1 only: the Pac-Man movement and pellet scoring logic, without the UI yet. Write automated tests covering wall collisions, eating pellets, and winning the game. Run the tests and show me the exact results."*
 
 **How to keep AI honest (Anti-Slop Check):**
@@ -151,7 +188,23 @@ See [Session 04: Securing AI-Generated Code](docs/04-securing-ai-generated-code.
 
 ---
 
+### Emergency Prompts When You Get Stuck
+
+> [!WARNING]
+> When you hit a wall, do not keep pasting the same error message over and over. Use one of these reset prompts:
+
+- **When the AI keeps repeating the same bug:**
+  > *"Stop editing code for a moment. Read the full error message, explain the root cause in plain English, and propose a minimal fix before touching any file."*
+- **When the chat gets too long and the AI starts forgetting rules:**
+  > *"Summarize what we have built so far, what is still left in `PRD.md`, and the exact next step so I can continue cleanly in a new chat."*
+- **When a new change breaks an existing feature:**
+  > *"Undo the last change that broke [feature name], explain why it broke, and rebuild it in smaller steps with a test first."*
+
+---
+
 ## Part 3: Real Example — Pac-Man + Leaderboard
+
+![Live screenshot of Pac-Man game and Hardened Leaderboard running in browser](assets/images/08-pacman-live-screenshot.png)
 
 ![Pac-Man Browser UI connected to Hardened Leaderboard API](assets/images/05-pacman-architecture.jpg)
 
@@ -160,6 +213,14 @@ This repository includes a complete, working example built with the exact workfl
 1. **Plan first**: Defined the Pac-Man maze, scoring rules, and non-goals (no login or external database needed for v1) in [PRD.md](PRD.md).
 2. **Rules & Security**: Added [AGENTS.md](AGENTS.md) and [.agents/rules/security.md](.agents/rules/security.md) so the AI validates player names (`2-16` safe characters), requires scores to be multiples of `10`, limits submission speed, and displays names safely without `innerHTML`.
 3. **Verified with real checks**: Separated the game rules (`src/game/engine.ts`) from the screen drawing (`src/game/renderer.ts`) and server (`src/server/app.ts`), backed by 9 automated tests (`npm test`), strict type checks, linting, and `npm audit` (0 vulnerabilities).
+
+**Try it yourself:**
+```bash
+cd examples/pacman-leaderboard
+npm install
+npm run dev
+```
+Then open `http://localhost:5173` in your browser to play Pac-Man and test the leaderboard.
 
 Read the full step-by-step story in [Session 06: End-to-End Example — Pac-Man + Leaderboard API](docs/06-end-to-end-example-pacman.md).
 

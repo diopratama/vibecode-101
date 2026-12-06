@@ -1,5 +1,7 @@
 # Session 01: Starting with a PRD (Product Requirements Document)
 
+![Anatomy of a Good Prompt vs. Vague Prompt](../assets/images/06-anatomy-of-good-prompt.jpg)
+
 The most common mistake in *vibecoding* is asking an AI to write code straight from a one-sentence idea, such as: *"Build an inventory management SaaS with Next.js"*. The result is almost always half-baked features, messy folder structures, and uncontrolled scope creep.
 
 The solution: **always start with a PRD** before touching any code.

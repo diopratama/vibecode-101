@@ -1,5 +1,7 @@
 # Session 03: Reducing Hallucinations & AI Slop
 
+![Small-Batch Loop vs. Giant Dump](../assets/images/07-small-batch-loop.jpg)
+
 **AI Slop** in software engineering refers to code that looks neat at a glance but hides serious issues: duplicated functions, *over-engineering*, noisy comments that explain nothing, silent *mocks/placeholders*, or calls to APIs/libraries that do not exist (hallucinations).
 
 ---
