@@ -18,11 +18,10 @@ This guide walks you through vibecoding from start to finish in plain English: *
 If this is your first time building an app with AI, do these three things before typing your first feature request:
 
 1. **Open an empty project folder** in your AI coding tool (such as Antigravity, Cursor, Claude Code, or Windsurf).
-2. **Copy the two starter templates** into your project folder:
-   - Copy [`templates/prd-template.md`](templates/prd-template.md) to `PRD.md` (your 1-page plan).
-   - Copy [`templates/agents-rules-template.md`](templates/agents-rules-template.md) to `AGENTS.md` (your house rules).
-   - *Tip: You do not need to do this manually. Ask your AI: "Copy `templates/prd-template.md` to `PRD.md` and `templates/agents-rules-template.md` to `AGENTS.md` in my project."*
-3. **Add a few starter helper skills** from [skills.sh](https://www.skills.sh/) (see the Starter Skill Pack in Step 2 below).
+2. **Copy the [`starter/`](starter/README.md) kit** into your project folder (`PRD.md`, `AGENTS.md`, and `.agents/rules/security.md`)—or paste this one-line prompt into your AI:
+   > *"Set up this project using the `starter/` structure from Vibecode 101: create `PRD.md`, `AGENTS.md`, and `.agents/rules/security.md`. Then ask me 5 clarifying questions about my app idea before writing any code."*
+3. **Or generate your first prompt visually** using the interactive [Prompt & PRD Builder](tools/prompt-builder.html) (open it in any browser).
+4. **Add a few starter helper skills** from [skills.sh](https://www.skills.sh/) (see the Starter Skill Pack in Step 2 below).
 
 ---
 
@@ -251,4 +250,14 @@ Once you are comfortable with the workflow above, explore the detailed modules a
 | [04 — Securing AI-Generated Code](docs/04-securing-ai-generated-code.md) | Preventing leaks, injection, slopsquatting, plus SonarQube setup. |
 | [05 — Common Mistakes vs. Best Practices](docs/05-common-mistakes-vs-best-practices.md) | Detailed comparison diagram and warning signs to watch for. |
 | [06 — End-to-End Example: Pac-Man](docs/06-end-to-end-example-pacman.md) | Full walkthrough of building [`examples/pacman-leaderboard`](examples/pacman-leaderboard/README.md). |
+| [07 — Before vs. After: Real Secure Code](docs/07-before-vs-after-secure-code.md) | Side-by-side comparison of unsafe AI output vs. hardened code. |
+| [Starter Kit](starter/README.md) | Ready-to-copy `PRD.md`, `AGENTS.md`, and `.agents/rules/security.md` with a 1-prompt setup. |
+| [Interactive Prompt & PRD Builder](tools/prompt-builder.html) | Browser tool to assemble your first structured prompt and `PRD.md`. |
 | [Templates](templates/prd-template.md) | Copyable [PRD](templates/prd-template.md), [`AGENTS.md`](templates/agents-rules-template.md), and [Security Checklist](templates/security-review-checklist.md). |
+
+---
+
+## Contributing & License
+
+- Contributions are welcome—see [CONTRIBUTING.md](CONTRIBUTING.md).
+- Released under the [MIT License](LICENSE).
