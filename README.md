@@ -13,6 +13,35 @@ This guide walks you through vibecoding from start to finish in plain English: *
 
 ---
 
+## Table of Contents
+
+### In This Guide
+1. [Quick Start: Your First 5 Minutes](#quick-start-your-first-5-minutes)
+2. [Part 1: Common Mistakes (Why Most AI-Built Apps Break)](#part-1-common-mistakes-why-most-ai-built-apps-break)
+3. [Part 2: The Best-Practice Workflow (Step by Step)](#part-2-the-best-practice-workflow-step-by-step)
+   - [Step 1: Start with a Simple Plan (PRD)](#step-1-start-with-a-simple-plan-prd)
+   - [Step 2: Set Ground Rules & Pick Helper Skills](#step-2-set-ground-rules--pick-helper-skills)
+   - [Step 3: Build One Small Piece at a Time & Verify](#step-3-build-one-small-piece-at-a-time--verify)
+   - [Step 4: Protect Your App Before Sharing It](#step-4-protect-your-app-before-sharing-it)
+   - [Emergency Prompts When You Get Stuck](#emergency-prompts-when-you-get-stuck)
+4. [Part 3: Real Example — Pac-Man + Leaderboard](#part-3-real-example--pac-man--leaderboard)
+5. [Quick Glossary (Plain English)](#quick-glossary-plain-english)
+6. [Deep-Dive Guides & Templates](#deep-dive-guides--templates)
+7. [Contributing & License](#contributing--license)
+
+### What Is Inside This Repository
+
+| Folder / File | What It Gives You |
+| :--- | :--- |
+| [`starter/`](starter/README.md) | Copy-paste starter kit (`PRD.md`, `AGENTS.md`, `.agents/rules/security.md`) with a 1-prompt setup. |
+| [`tools/`](tools/prompt-builder.html) | Interactive [Prompt & PRD Builder](https://diopratama.github.io/vibecode-101/) running live on GitHub Pages. |
+| [`docs/`](docs/01-starting-with-prd.md) | 7 step-by-step guides covering PRDs, `skills.sh`, anti-slop, SonarQube security, and code diffs. |
+| [`templates/`](templates/prd-template.md) | Reusable PRD, `AGENTS.md`, and Security Review Checklist templates. |
+| [`examples/pacman-leaderboard/`](examples/pacman-leaderboard/README.md) | Working Pac-Man game + hardened Express API with 9 automated tests and 0 audit vulnerabilities. |
+| [`assets/images/`](assets/images/01-architect-and-builder.jpg) | Visual diagrams and a live screenshot of the Pac-Man example app. |
+
+---
+
 ## Quick Start: Your First 5 Minutes
 
 If this is your first time building an app with AI, do these three things before typing your first feature request:
