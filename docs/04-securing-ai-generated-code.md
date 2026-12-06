@@ -30,6 +30,8 @@ AI models are optimized to make code **work quickly**, not to make it **secure b
 
 ## 2. Shift-Left Security: Preventive Skills & In-Loop Verification
 
+![Security verification pipeline from AI code to Safe to Ship](../assets/images/04-security-gate-loop.jpg)
+
 To minimize security findings *before* code ever reaches CI/CD security gates, combine **preventive skills & always-on rules** while AI writes code with **deterministic automated verification** inside the coding loop.
 
 ### A. Local Security Skills & Always-On Workspace Rules

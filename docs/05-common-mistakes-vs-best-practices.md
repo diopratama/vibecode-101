@@ -6,6 +6,8 @@ Many developers try AI coding by typing a single broad prompt, accepting whateve
 
 ## Workflow Comparison
 
+![Common Prompt-and-Pray mistakes vs. Structured Best Practices](../assets/images/02-mistakes-vs-best-practice.jpg)
+
 ```mermaid
 flowchart LR
   subgraph Common["Common Workflow (Prompt-and-Pray)"]

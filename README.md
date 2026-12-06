@@ -1,5 +1,7 @@
 # Vibecode 101: A Practical Guide for Everyday Builders
 
+![Architect guiding AI builder with a PRD and Rules](assets/images/01-architect-and-builder.jpg)
+
 You do not need to be a software engineer to build useful apps with AI. Think of yourself as the **architect and project manager**, and the AI as a **very fast builder**. If you give vague instructions, the builder guesses—and guesses lead to broken features, messy layouts, and security holes.
 
 This guide walks you through vibecoding from start to finish in plain English: **first, what usually goes wrong**, and **second, the step-by-step workflow to get safe, working results**.
@@ -7,6 +9,8 @@ This guide walks you through vibecoding from start to finish in plain English: *
 ---
 
 ## Part 1: Common Mistakes (Why Most AI-Built Apps Break)
+
+![Common Prompt-and-Pray mistakes vs. Structured Best Practices](assets/images/02-mistakes-vs-best-practice.jpg)
 
 Most beginners start vibecoding the exact same way—and hit the same walls. Here are the five most common mistakes and what happens when you make them.
 
@@ -96,6 +100,8 @@ See [Session 01: Starting with a PRD](docs/01-starting-with-prd.md) and the [PRD
 
 ### Step 2: Set Ground Rules & Pick Helper Skills
 
+![PRD, AGENTS.md Rules, and Agent Skills working together](assets/images/03-prd-rules-skills.jpg)
+
 Once you have a plan, give the AI permanent house rules and specialized helpers:
 
 - **House Rules (`AGENTS.md` and `.agents/rules/`)**: Short rules stored in your project folder that apply to *every* prompt—such as "never hardcode passwords or API keys," "always check inputs on the server," and "never leave fake placeholder data."
@@ -130,6 +136,8 @@ See [Session 03: Reducing Hallucinations & AI Slop](docs/03-anti-hallucination-a
 
 ### Step 4: Protect Your App Before Sharing It
 
+![Security verification pipeline from AI code to Safe to Ship](assets/images/04-security-gate-loop.jpg)
+
 Even when an app looks and plays great, run a security check before putting it online:
 
 1. **Always-on rules**: Keep basic security guardrails in `.agents/rules/security.md` so the AI applies them automatically.
@@ -144,6 +152,8 @@ See [Session 04: Securing AI-Generated Code](docs/04-securing-ai-generated-code.
 ---
 
 ## Part 3: Real Example — Pac-Man + Leaderboard
+
+![Pac-Man Browser UI connected to Hardened Leaderboard API](assets/images/05-pacman-architecture.jpg)
 
 This repository includes a complete, working example built with the exact workflow above in [`examples/pacman-leaderboard`](examples/pacman-leaderboard/README.md):
 

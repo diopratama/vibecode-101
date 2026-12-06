@@ -1,5 +1,7 @@
 # Session 06: End-to-End Example — Pac-Man + Hardened Leaderboard API
 
+![Pac-Man Browser UI connected to Hardened Leaderboard API](../assets/images/05-pacman-architecture.jpg)
+
 This walkthrough applies every practice from Sessions 01–05 to build a real, runnable application in [`examples/pacman-leaderboard`](../examples/pacman-leaderboard/README.md): a playable HTML5 Canvas Pac-Man game backed by a hardened Express Leaderboard API.
 
 ---

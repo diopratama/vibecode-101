@@ -1,5 +1,7 @@
 # Session 02: Agent Skills, Rules & Context Management
 
+![PRD, AGENTS.md Rules, and Agent Skills working together](../assets/images/03-prd-rules-skills.jpg)
+
 Modern AI agents don't rely on a single giant *system prompt*. To keep outputs consistent and prevent the agent from forgetting conventions, we split knowledge into **Rules**, **Skills**, and **Tools/MCP**.
 
 ---
